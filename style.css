@@ -27,12 +27,12 @@ h1{font-weight:850;font-size:clamp(76px,min(15vw,22svh),208px);line-height:.82;m
 .swatch{display:inline-block;width:18px;height:4px;border-radius:2px;vertical-align:middle;margin:0 5px 3px 0;background:var(--green)}.swatch.w{background:var(--ink)}
 .posts{padding:72px 0 40px}
 .posts h2,.about h2{font-size:22px;font-weight:600;margin:0 0 18px}
-.posts ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:56px 24px}
+.posts ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:56px 24px}
 .posts li:first-child{grid-column:1/-1}
 .posts li a{display:block;background:none}
 .posts img,.cover img{display:block;width:100%;height:auto;border-radius:6px;background:#050606}
-.posts li img{transition:filter .3s}.posts li a:hover img{filter:brightness(1.18)}
-.posts h3{font-weight:750;font-size:clamp(25px,2.5vw,32px);line-height:1.1;margin:20px 0 0;letter-spacing:-.01em;transition:color .2s}
+.posts li img{transition:filter .3s}.posts li+li img{aspect-ratio:16/9;object-fit:cover}.posts li a:hover img{filter:brightness(1.18)}
+.posts h3{font-weight:750;font-size:clamp(23px,2.1vw,28px);line-height:1.1;margin:20px 0 0;letter-spacing:-.01em;transition:color .2s}
 .posts li:first-child h3{font-size:clamp(28px,4.2vw,54px);margin-top:26px}
 .posts li a:hover h3{color:var(--green)}
 .posts li p{margin:.45em 0 0;color:var(--dim);max-width:52ch;line-height:1.5}
@@ -66,6 +66,12 @@ button:hover{border-color:var(--ink)}button[aria-pressed=true]{background:var(--
 details{margin-top:14px;color:var(--dim);font-size:15px}summary{cursor:pointer;width:max-content}
 table{border-collapse:collapse;margin-top:12px;font-variant-numeric:tabular-nums}td,th{text-align:left;padding:4px 22px 4px 0;font-weight:400}th{color:var(--ink)}
 .tw{max-height:300px;overflow:auto}
+.scores .s{display:grid;grid-template-columns:150px 1fr 52px 96px;gap:0 20px;align-items:center;padding:13px 0;border-top:1px solid var(--faint)}.scores .s:last-child{border-bottom:1px solid var(--faint)}
+.scores b{font-weight:500}.scores .v{font-size:22px;font-weight:750;font-variant-numeric:tabular-nums;text-align:right}.scores .r{color:var(--dim);font-size:15px;white-space:nowrap}
+.ax{position:relative;height:24px}.ax i{position:absolute;top:50%}.ax .ln{left:0;right:0;height:2px;margin-top:-1px;background:var(--faint)}.ax .bar{height:4px;margin-top:-2px;background:#6f6c66}
+i.old,i.new,i.best{display:inline-block;border-radius:50%}.ax .old,.ax .new{width:14px;height:14px;margin:-7px 0 0 -7px;box-shadow:0 0 0 2px var(--bg)}i.old{background:#8f8c85}i.new{background:var(--green)}.ax .best{width:3px;height:20px;margin:-10px 0 0 -1px;border-radius:2px}i.best{background:var(--ink)}
+.lg{display:flex;flex-wrap:wrap;gap:6px 26px;color:var(--dim);font-size:15px;margin:0 0 14px}.lg i{width:12px;height:12px;margin-right:8px;vertical-align:-1px}.lg i.best{width:3px;height:16px;border-radius:2px;vertical-align:-3px}
+table.big{font-size:18px;margin:0 0 1.4em}table.big td,table.big th{padding:9px 40px 9px 0;border-bottom:1px solid var(--faint)}table.big th{color:var(--dim);font-size:15px}
 .next{border-top:1px solid var(--faint);margin-top:4em;padding-top:26px}.next span{color:var(--dim);display:block;font-size:16px}.next a{font-size:28px;font-weight:750;line-height:1.25}
 @media (max-width:760px){
   .wrap{padding:0 20px}.top{padding:18px 0}.top nav{gap:20px;font-size:15px}
@@ -73,6 +79,6 @@ table{border-collapse:collapse;margin-top:12px;font-variant-numeric:tabular-nums
   .hero .road{position:relative;inset:auto;width:calc(100% + 16px);margin:14px -8px 30px}
   .posts{padding-top:48px}.posts ol{grid-template-columns:1fr;gap:40px}
   .about{grid-template-columns:1fr}.cars{grid-template-columns:1fr;gap:16px}.cars li{display:grid;grid-template-columns:1fr auto;align-items:baseline}.cars .g{grid-column:1/-1}
-  article{padding-top:4vh}
+  article{padding-top:4vh}.scores .s{grid-template-columns:1fr auto auto;gap:4px 14px}.scores .ax{grid-row:2;grid-column:1/-1;margin:0 7px}table.big{font-size:16px}table.big td,table.big th{padding:9px 16px 9px 0}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
